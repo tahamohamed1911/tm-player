@@ -1,15 +1,15 @@
 {
   "id": "com.taha.tmplayer",
-  "version": "2.14.8",
+  "version": "2.14.9",
   "type": "web",
   "title": "TM Player",
   "appDescription": "A lightweight IPTV player for your own Xtream subscription: live TV with a guide, films, series, search and optional TMDB posters, cast and trailers.",
   "iconUri": "https://raw.githubusercontent.com/tahamohamed1911/tm-player/main/icon160.png",
   "sourceUrl": "https://example.com/tm-player",
   "rootRequired": false,
-  "ipkUrl": "https://raw.githubusercontent.com/tahamohamed1911/tm-player/main/com.taha.tmplayer_2.14.8_all.ipk?v=2.14.8",
+  "ipkUrl": "https://raw.githubusercontent.com/tahamohamed1911/tm-player/main/com.taha.tmplayer_2.14.9_all.ipk?v=2.14.9",
   "ipkHash": {
-    "sha256": "25be5f69a7c9829e5fadf5cc5b8df724e0392c7d7a5825440bbf311fec1b48c7"
+    "sha256": "286231b0d1e5af5e8e61eefaab76744814b81e6c4e57693435a4e4c53e20572b"
   },
-  "ipkSize": 235542
+  "ipkSize": 236728
 }
